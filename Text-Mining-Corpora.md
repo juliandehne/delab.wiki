@@ -1,0 +1,7 @@
+# list of corpora
+
+ For the detection of problematic speech or to suggest moderation. Labeled corpora are needed:
+
+## argumentation mining
+
+https://github.com/peldszus/arg-microtexts/tree/master/corpus
