@@ -5,3 +5,5 @@
 ## argumentation mining
 
 https://github.com/peldszus/arg-microtexts/tree/master/corpus
+
+http://corpora.aifdb.org/
