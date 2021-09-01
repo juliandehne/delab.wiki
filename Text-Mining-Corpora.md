@@ -4,6 +4,8 @@
 
 ## argumentation mining
 
-https://github.com/peldszus/arg-microtexts/tree/master/corpus
+# https://github.com/peldszus/arg-microtexts/tree/master/corpus
 
-http://corpora.aifdb.org/
+# http://corpora.aifdb.org/
+
+# https://nlds.soe.ucsc.edu/software
