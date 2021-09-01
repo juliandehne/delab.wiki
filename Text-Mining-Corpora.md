@@ -9,3 +9,9 @@
 - http://corpora.aifdb.org/
 
 - https://nlds.soe.ucsc.edu/software
+
+## political speech
+
+## German
+
+https://politische-reden.eu/
