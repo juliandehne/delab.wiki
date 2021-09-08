@@ -12,6 +12,10 @@
 
 ## political speech
 
-## German
+### international
+
+https://www.clarin.eu/content/parlamint-towards-comparable-parliamentary-corpora
+
+### German
 
 https://politische-reden.eu/
