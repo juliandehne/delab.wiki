@@ -9,4 +9,4 @@ Topic Similarity
 
 ## Existing Projects
 
-- https://github.com/CornellNLP/Cornell-Conversational-Analysis-Toolkit
+- https://github.com/CornellNLP/Cornell-Conversational-Analysis-Toolkit (https://pypi.org/project/convokit/)
