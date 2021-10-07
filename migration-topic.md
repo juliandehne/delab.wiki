@@ -6,10 +6,12 @@
 
 ​                            [#migration](https://ritetag.com/hashtag-stats/migration)
 
-- #migration #chain #wall #lottery #immigration #visa #data #trump #parents #cloud #europe #policy #border
+- #migration #chain #wall #immigration #visa #europe #policy #border
 - #chainmigration #daca #endchainmigration #endchain #massmigration #mass #visalottery #buildwall
 
+<u>However...</u>
 
+1. I removed "#datamigration" as this obviously is a different topic
 
-I removed "#datamigration" as this obviously is a different topic
+2. I don't like #trump #parents #cloud #lottery, as they give a certain angle to the topic
 
