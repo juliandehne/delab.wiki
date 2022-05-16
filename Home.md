@@ -6,5 +6,5 @@
 
 ## NCE Documentation
 
-[Project Structure](norm culture experiment.drawio.pdf)
+[Project Structure](norm_culture_experiment.drawio.pdf)
 [ER-Diagram](delab_twintolerancerating.png)
