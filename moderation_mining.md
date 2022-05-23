@@ -26,7 +26,7 @@ python -m nltk.downloader vader_lexicon
 
 2. Download the sentence-transformer models used for bertopic:
 
-At the time of writing this they are available here: https://public.ukp.informatik.tu-darmstadt.de/reimers/sentence-transformers/v0.2/
+At the time of writing this they are available here: https://public.ukp.informatik.tu-darmstadt.de/reimers/sentence-transformers/v0.2/ and in the delab project share under topic_modelling
 
 - download distiluse-base-multilingual-cased-v2
 - download all-mpnet-base-v2
