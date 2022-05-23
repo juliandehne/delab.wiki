@@ -2,8 +2,7 @@
 
 The [Project Structure](work_pipeline.pdf) diagram below  the general idea of the experiment.
 
-1. First intolerant tweets are downloaded, then labeled and tweets are sent out afterwards. The [ER-Diagram](delab_twintolerancerating.png) shows 
-   the databasestructure.
+1. First intolerant tweets are downloaded, then labeled and tweets are sent out afterwards. The [ER-Diagram](delab_twintolerancerating.png) shows the databasestructure. The download for the intolerant tweet runs as a django-background task on a daily basis.
 2. The downloaded tweets are linked to a simplerequest object that holds the query used and the general topic. From these tweets there is a 1:1 relationship to candidates that could be considered intolerant (based on slurs occuring at the moment).
 3. After labeling the candidate (the label is stored in twintolerancerating) the delab_intolerance_answer entry is created which contains alternative answers to the intolerant tweet.
 4. The intoleranceanswervalidation table holds the entries when one or more researchers have reviewed the generated answers and the intolerant tweet and have given their ok with sending out the generated response.
