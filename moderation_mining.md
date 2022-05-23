@@ -47,10 +47,20 @@ At the time of writing this they are available here: https://public.ukp.informat
 
 ### Run the analytics script
 
-Run the command 'python manage.py runscript pipeline'. This will fill the delab_twcandidate table with possible 
+1. (optional) The pipeline will be run for the data that is in available on the postgres_port. In the normal 
+   circumstances, 
+   this 
+is the data that you downloaded when hosting the website. However, if you intend on analyzing the data on the server 
+you need to create a port forwarding of the 5432 port. 
+2. Run the command 'python manage.py runscript pipeline'. This will fill the delab_twcandidate table with possible 
    candidates that are moderating based on a this formula:
 
 ![moderator_indesx](https://user-images.githubusercontent.com/22906595/169807208-87c65623-8c9f-458c-8479-694555fbdba2.jpg)
 
 The formula calculates the sentiment before and after each tweet, the number of different authors before and after the tweet. The number of deleted or banned tweets before and after, and the variance of the topics before and after each tweet, finally it takes into account the sentiment of the tweet itself. The arguments, ethotical attacks as well as the bans that are included in the formula are not implemented yet.
 
+### Label/Validate Candidates as moderating/or not
+
+1. Run the website 
+2. Go to "labeling moderation" as shown in the screenshot in the beginning
+3. Analyze the results with the jupyter notebook (notebooks/weekly_6.ipynb) or have a look [here](https://github.com/juliandehne/delab/blob/master/notebooks/weekly_6.ipynb)
