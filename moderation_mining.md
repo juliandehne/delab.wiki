@@ -40,8 +40,7 @@ At the time of writing this they are available here: https://public.ukp.informat
 
 ### Download Twitter Data
 
-1. Option A: Start the website as described [here](https://github.
-   com/juliandehne/delab#running-the-project-as-a-website). Use the Query Tab to download Twitter Data. It will be 
+1. Option A: Start the website as described [here](https://github.com/juliandehne/delab#running-the-project-as-a-website). Use the Query Tab to download Twitter Data. It will be 
    stored in the postgres db. This way is preferable as the website is needed anyways to label the data in the 
    following steps.  
 2. Option B: Run the command: python manage.py runscript download_conversations 
