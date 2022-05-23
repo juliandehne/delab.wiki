@@ -14,7 +14,7 @@ First complete the [basic setup](https://github.com/juliandehne/delab#basic-setu
 
 ### Download NLP-requirements
 
-Run the following commands:
+1. Run the following commands:
 
 ```bash 
 
@@ -24,3 +24,29 @@ python -m nltk.downloader vader_lexicon
 
 ```
 
+2. Download the sentence-transformer models used for bertopic:
+
+At the time of writing this they are available here: https://public.ukp.informatik.tu-darmstadt.de/reimers/sentence-transformers/v0.2/
+
+- download distiluse-base-multilingual-cased-v2
+- download all-mpnet-base-v2
+- unpack the files in the home directory so they can be found under the same name
+- (alternative) change the bertopic models to 'sentence-transformers/all-mpnet-base-v2' in the method 
+  get_embedding_model(language) in the train_topic_model.py file in delab/topic. This will lead to downloading the 
+  model. However. When running this code regularly, the server will at some point forbid another download. 
+
+3. (optional) configure your python torch installation to support CUDA in order to use the GPU which improves the 
+   performance drastically
+
+### Download Twitter Data
+
+1. Option A: Start the website as described [here](https://github.
+   com/juliandehne/delab#running-the-project-as-a-website). Use the Query Tab to download Twitter Data. It will be 
+   stored in the postgres db. This way is preferable as the website is needed anyways to label the data in the 
+   following steps.  
+2. Option B: Run the command: python manage.py runscript download_conversations 
+
+### Run the analytics script
+
+Run the command 'python manage.py runscript pipeline'. This will fill the delab_twcandidate table with possible 
+   candidates that are moderating based on a this formula:
