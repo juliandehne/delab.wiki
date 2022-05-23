@@ -15,7 +15,7 @@ The [Project Structure](work_pipeline.pdf) diagram below  the general idea of th
 2. Label the tweets as intolerant or not on the website
 ![screenshot1](https://user-images.githubusercontent.com/22906595/169826475-5fdf1d51-a99e-4842-94e5-333f5061e7c1.png)
 
-3. Validate the answers as acceptable or not
+3. Validate the answers as acceptable or not (the data is faked in this screenshot, so no privacy rights or twitter contracts are broken)
 ![screenshot2](https://user-images.githubusercontent.com/22906595/169826501-bb602d41-f145-41e3-befc-2ea799c5a834.png)
 
 4. Have a look on the twitter account who is posting (https://twitter.com/DeliberationAi/with_replies)
