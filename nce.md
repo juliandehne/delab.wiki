@@ -1,6 +1,21 @@
 ## NCE Documentation
 
-The project structure diagram below shows the general idea of the experiment. First intolerant tweets are downloaded, then labeled and tweets are sent out afterwards. The ER-Diagram shows the databasestructure. The downloaded tweets are linked to a simplerequest object that holds the query used and the general topic. From these tweets there is a 1:1 relationship to candidates that could be considered intolerant (based on slurs occuring at the moment). After labeling the candidate (the label is stored in twintolerancerating) the delab_intolerance_answer entry is created which contains alternative answers to the intolerant tweet. The intoleranceanswervalidation table holds the entries when one or more researchers have reviewed the generated answers and the intolerant tweet and have given their ok with sending out the generated response.
+The [Project Structure](work_pipeline.pdf) diagram below  the general idea of the experiment.
 
-* [Project Structure](work_pipeline.pdf)
-* [ER-Diagram](delab_twintolerancerating.png)
+1. First intolerant tweets are downloaded, then labeled and tweets are sent out afterwards. The [ER-Diagram](delab_twintolerancerating.png) shows 
+   the databasestructure.
+2. The downloaded tweets are linked to a simplerequest object that holds the query used and the general topic. From these tweets there is a 1:1 relationship to candidates that could be considered intolerant (based on slurs occuring at the moment).
+3. After labeling the candidate (the label is stored in twintolerancerating) the delab_intolerance_answer entry is created which contains alternative answers to the intolerant tweet.
+4. The intoleranceanswervalidation table holds the entries when one or more researchers have reviewed the generated answers and the intolerant tweet and have given their ok with sending out the generated response.
+
+### Run the Experiment
+
+1. Run the website as described [here](https://github.com/juliandehne/delab#running-the-project-as-a-website)
+
+2. Label the tweets as intolerant or not on the website
+
+3. Validate the answers as acceptable or not
+
+4. Have a look on the twitter account who is posting (https://twitter.com/DeliberationAi/with_replies)
+
+
