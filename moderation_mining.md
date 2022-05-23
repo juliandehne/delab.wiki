@@ -4,7 +4,8 @@
 ### Introduction
 
 The idea is to find tweets online that are trying to moderate a twitter discussion. 
-When running the website, these can be labeled as moderating or not. For an intuition, a screenshot is ![provided](./moderation_label_view.png).
+When running the website, these can be labeled as moderating or not. For an intuition, a screenshot is
+![provided](moderation_label_view.png).
 
 
 ### Complete Basic Setup
