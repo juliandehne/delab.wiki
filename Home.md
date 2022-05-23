@@ -1,9 +1,6 @@
-# Welcome to the whowhatwhy wiki!
+# Welcome to the delab wiki!
 
-## Literatur overview
-
-[NLP-Tools](NLP-Tooling)
-
-[NCE-Documentation](nce)
-[Moderation_mining](moderation_mining)
+* [NLP-Tools](NLP-Tooling)
+* [NCE-Documentation](nce)
+* [Moderation_mining-Documentation](moderation_mining)
 
