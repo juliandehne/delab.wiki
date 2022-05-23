@@ -50,3 +50,8 @@ At the time of writing this they are available here: https://public.ukp.informat
 
 Run the command 'python manage.py runscript pipeline'. This will fill the delab_twcandidate table with possible 
    candidates that are moderating based on a this formula:
+
+![moderator_indesx](https://user-images.githubusercontent.com/22906595/169807208-87c65623-8c9f-458c-8479-694555fbdba2.jpg)
+
+The formula calculates the sentiment before and after each tweet, the number of different authors before and after the tweet. The number of deleted or banned tweets before and after, and the variance of the topics before and after each tweet, finally it takes into account the sentiment of the tweet itself. The arguments, ethotical attacks as well as the bans that are included in the formula are not implemented yet.
+
