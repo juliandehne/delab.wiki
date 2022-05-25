@@ -52,8 +52,7 @@ At the time of writing this they are available here: https://public.ukp.informat
    this 
 is the data that you downloaded when hosting the website. However, if you intend on analyzing the data on the server 
 you need to create a port forwarding of the 5432 port. 
-2. Run the command 'python manage.py runscript pipeline'. This will fill the delab_twcandidate table with possible 
-   candidates that are moderating based on a this formula:
+2. Run the command 'python manage.py runscript pipeline [--script-args [v0.0.1] [True|False] [twitter|reddit]]'. The first script argument is the version of the experiment run. This should correspond to the version selected when downloading the data in the web interface. The second argument asks whether the topic model should be retrained based on the new data. The third argument asks whether twitter or reddit data in the database should be used.  This will fill the delab_twcandidate table with possible candidates that are moderating based on a this formula:
 
 ![moderator_indesx](https://user-images.githubusercontent.com/22906595/169807208-87c65623-8c9f-458c-8479-694555fbdba2.jpg)
 
