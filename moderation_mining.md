@@ -1,5 +1,6 @@
 ## Moderation_Mining
 
+**Warnning: Deprecated. This is the old formula based approach for moderation mining. Currently we are using a phrase based approach.**
 
 ### Introduction
 
